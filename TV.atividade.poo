@@ -1,0 +1,51 @@
+package TV.atividade.poo;
+
+import java.util.ArrayList;
+
+public class Tv {
+    
+    boolean ligada = false;
+    ArrayList<Canal> listaDeCanais = new ArrayList<>();
+
+    ,
+    int volume = 25;
+    Canal canal;
+
+    void ligar() {
+        ligada = true;
+    }
+
+    void desligar() {
+        ligada = false;
+    }
+
+    void aumentarVolume() {
+        volume++;
+    }
+
+    void diminuirVolume() {
+        volume--;
+    }
+
+    void mudarCanal(Canal novoCanal) {
+        canal = novoCanal;
+    }
+
+    void adicionarCanal(Canal canal) {
+        listaDeCanais.add(canal)
+
+        public boolean isLigada() {
+            this.ligada = !this.ligada;
+            if (isligada()){
+                System.out.println("a televisao foi Ligada!");
+            }else{
+                System.out.println("a televisao foi desligada!");
+            }
+    }
+        public void mensagemTVDesligada(){
+            System.out.println("A TV está desligada, ligue-a primeiro.");
+        }
+     }
+
+. }
+
